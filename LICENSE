@@ -1,0 +1,4 @@
+Aureon-TTS-PTBR, de Paulo Victor (https://huggingface.co/plvictor/Aureon-TTS-PTBR), licença CC BY-NC 4.0:
+uso não comercial, com crédito. Baseado no Pocket TTS, da Kyutai (CC BY 4.0, https://huggingface.co/kyutai/pocket-tts).
+Alterações: convertido para ONNX (int8 em parte dos arquivos) para o sherpa-onnx; amostras de voz regravadas em mono, 24 kHz.
+Não use estas vozes para se passar por outra pessoa ou enganar.
